@@ -1,0 +1,9 @@
+# PDFs sind groß und nicht quellbar – aus Quellen extrahiert
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
